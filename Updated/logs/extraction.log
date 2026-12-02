@@ -1,0 +1,29 @@
+processed 10/210 ok=10
+processed 20/210 ok=20
+processed 30/210 ok=30
+processed 40/210 ok=40
+processed 50/210 ok=50
+processed 10/210 ok=63
+processed 20/210 ok=73
+processed 30/210 ok=83
+processed 40/210 ok=93
+processed 50/210 ok=103
+processed 60/210 ok=113
+processed 70/210 ok=123
+processed 80/210 ok=133
+processed 90/210 ok=143
+processed 100/210 ok=153
+processed 110/210 ok=163
+processed 120/210 ok=173
+processed 130/210 ok=183
+processed 140/210 ok=193
+processed 150/210 ok=203
+{
+  "attempted": 210,
+  "success_or_fallback": 210,
+  "failures": 0,
+  "fallback_count": 0,
+  "json_success_rate": 1.0,
+  "mean_elapsed_sec": 11.992782085564485,
+  "model": "qwen3.5:4b"
+}

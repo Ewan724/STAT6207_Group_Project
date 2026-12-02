@@ -1,0 +1,33 @@
+project_root: "."
+output_dir: "group assignment"
+paths:
+  cv_dir: "CV"
+  gt_dir: "JD + Hired CV"
+  xlsx: "Manatal Examples – JD & CV (anonymised).xlsx"
+  plan_pdf: "AI_CV_Matching_Project_Plan.pdf"
+ollama:
+  base_url: "http://127.0.0.1:11434"
+  model: "qwen3.5:4b"
+  fallback_model: "qwen3.8:27b"
+  timeout: 300
+  fallback_timeout: 600
+  temperature: 0
+  seed: 42
+  num_ctx: 8192
+  num_predict: 2000
+  top_p: 1.0
+  think: false
+seed: 42
+extraction:
+  chunk_threshold: 8000
+clustering:
+  distance_threshold: 0.35
+  min_clusters: 100
+  max_clusters: 200
+autoencoder:
+  latent_dim: 32
+  hidden_dims: [256, 64]
+  dropout: 0.0
+  max_iter: 500
+retrieval:
+  top_k: 10

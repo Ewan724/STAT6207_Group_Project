@@ -1,0 +1,101 @@
+
+===== run_all started 2026-12-02 12:04:01 =====
+[01b] extraction quality vs Excel skills (0.6s) exit=0
+                       group  docs  terms  grounded_rate  json_ok_rate  docs_with_validation_errors
+                         all   210   6413       0.944956           1.0                          0.0
+                       gt_cv    30    689       0.957910           1.0                          0.0
+                       gt_jd    30    966       0.873706           1.0                          0.0
+                     pool_cv   100   3015       0.975788           1.0                          0.0
+               unlabelled_jd    50   1743       0.925990           1.0                          0.0
+pool_cv_excel_skill_coverage   100   2087       0.884523           NaN                          NaN
+
+[02] keyword canonicalisation and clustering (5.4s) exit=0
+{
+  "cluster_count": 309,
+  "singleton_rate": 0.20711974110032363,
+  "silhouette": 0.3778091319729498,
+  "mean_coherence": 0.7693527508090615,
+  "merge_accuracy_sampled": null,
+  "distance_threshold": 0.5,
+  "unique_train_keywords": 3123,
+  "embedding_method": "char_tfidf_svd"
+}
+
+[03] document matrix and autoencoder (3.5s) exit=0
+{
+  "input_dim": 309,
+  "latent_dim": 32,
+  "hidden_dims": [
+    256,
+    64,
+    32,
+    64,
+    256
+  ],
+  "encoder_hidden_dims": [
+    256,
+    64
+  ],
+  "dropout": 0.0,
+  "denoising": false,
+  "seed": 42,
+  "best_epoch": 78,
+  "validation_mse": 0.0025984514504671097,
+  "cluster_count": 309,
+  "train_docs": 124,
+  "val_docs": 21,
+  "heldout_docs": 60,
+  "protocol": "primary_holdout_gt",
+  "implementation": "sklearn_mlp_autoencoder",
+  "idf_fit": "train_only_no_gt"
+}
+
+[04] ranking and retrieval metrics (3.1s) exit=0
+            model  n_queries  hits  recall_at_10  hit_at_1  hit_at_5  mrr_at_10  ndcg_at_10  precision_at_10  wilson_ci_low  wilson_ci_high  bootstrap_ci_low  bootstrap_ci_high
+        M0_random         30     1      0.033333  0.000000  0.000000   0.003704    0.010034         0.003333       0.005908        0.166708          0.000000           0.100000
+         M1_tfidf         30    19      0.633333  0.200000  0.500000   0.333611    0.405273         0.063333       0.455132        0.781263          0.466667           0.800000
+         M2_svd32         30    20      0.666667  0.066667  0.333333   0.219418    0.322693         0.066667       0.487797        0.807697          0.500000           0.833333
+          M3_ae32         30    13      0.433333  0.166667  0.300000   0.229299    0.275815         0.043333       0.273772        0.608030          0.266667           0.600000
+       M4_ae_meta         30    26      0.866667  0.266667  0.466667   0.375159    0.485803         0.086667       0.703183        0.946904          0.733333           0.966667
+        M5_hybrid         30    12      0.400000  0.133333  0.200000   0.186601    0.234550         0.040000       0.245904        0.576799          0.233333           0.566667
+M6_role_heuristic         30    29      0.966667  0.333333  0.566667   0.454881    0.571058         0.096667       0.833292        0.994092          0.900000           1.000000
+expected_random 0.07692307692307693
+
+[05] error analysis and diagnostic figures (1.8s) exit=0
+wrote error analysis
+
+[06] report figures and comparison tables (1.2s) exit=0
+wrote report figures and tables
+
+[07] integrity / tie-bias quality checks (0.5s) exit=0
+{
+  "n_checks": 15,
+  "n_passed": 15,
+  "n_candidates": 130,
+  "n_gt_pairs": 30
+}
+all checks passed
+
+[08] generate VALIDATION.md from artifacts (0.4s) exit=0
+updated README results block
+wrote VALIDATION.md
+
+
+===== run_all started 2026-12-02 12:09:59 =====
+[07] integrity / tie-bias quality checks (0.5s) exit=0
+{
+  "n_checks": 16,
+  "n_passed": 16,
+  "n_candidates": 130,
+  "n_gt_pairs": 30
+}
+WARNINGS:
+ - Held-out query representation: 1 JD(s) (P08) have zero exact keyword-cluster matches after train-only canonicalisation. Their TF-IDF/SVD query vectors are all-zero, so M1/M2 cannot rank them by content and the observed order is the hash tie-break. This is a representation limitation, not model evidence. See results/tables/heldout_query_coverage.csv.
+ - Old lexicographic tie-break would have reported M1_tfidf Recall@10 = 20/30 instead of the hash-based 19/30. The difference comes from a large all-zero-score tie, so the old rule inflated the headline; the hash rule removes that ID-order artefact.
+ - Old lexicographic tie-break would have reported M2_svd32 Recall@10 = 21/30 instead of the hash-based 20/30. The difference comes from a large all-zero-score tie, so the old rule inflated the headline; the hash rule removes that ID-order artefact.
+all checks passed
+
+[08] generate VALIDATION.md from artifacts (0.4s) exit=0
+updated README results block
+wrote VALIDATION.md
+

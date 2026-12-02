@@ -1,0 +1,27 @@
+{
+  "input_dim": 309,
+  "latent_dim": 32,
+  "hidden_dims": [
+    256,
+    64,
+    32,
+    64,
+    256
+  ],
+  "encoder_hidden_dims": [
+    256,
+    64
+  ],
+  "dropout": 0.0,
+  "denoising": false,
+  "seed": 42,
+  "best_epoch": 78,
+  "validation_mse": 0.0025984514504671097,
+  "cluster_count": 309,
+  "train_docs": 124,
+  "val_docs": 21,
+  "heldout_docs": 60,
+  "protocol": "primary_holdout_gt",
+  "implementation": "sklearn_mlp_autoencoder",
+  "idf_fit": "train_only_no_gt"
+}
