@@ -1,0 +1,31 @@
+jd_id,jd_title,role_family,hired_cv_id,hired_rank,hired_score,top1_cv_id,top1_score,top1_role_family,same_role,must_have_coverage_hired,outcome
+P01,Regional Finance Controller,Finance & Legal,CAND-101,24,0.8806,CV-088,0.9571,Operations & HR,False,1.0,miss@10
+P02,Sales Manager in Indonesia,Sales & BD,CAND-102,7,0.9309,CV-057,0.9566,Sales & BD,True,0.0,hit@10
+P03,GTM Marketing Manager / Lead,Marketing,CAND-103,2,0.9613,CV-097,0.9727,Leadership/Other,False,0.0,hit@10
+P04,Data Engineer,Data & AI,CAND-104,8,0.9463,CV-043,0.989,Data & AI,True,0.833,hit@10
+P05,Product Manager — WMS & Warehouse Integrations,Product,CAND-105,38,0.9033,CV-061,0.959,Sales & BD,False,0.0,miss@10
+P06,Deployment Strategist,Data & AI,CAND-106,30,0.9279,CAND-114,0.975,Sales & BD,False,0.0,miss@10
+P07,Marketing Manager (HK & SG),Marketing,CAND-107,44,0.8691,CV-054,0.9715,Design & Creative,False,0.25,miss@10
+P08,Field Service Engineer (FSE),Engineering,CAND-108,30,0.9397,CV-019,0.9683,Engineering,True,0.0,miss@10
+P09,Tech Lead,Engineering,CAND-109,24,0.9195,CAND-103,0.9647,Marketing,False,0.4,miss@10
+P10,Regional Lead Designer UI/UX,Design & Creative,CAND-110,11,0.9141,CAND-116,0.9575,Design & Creative,True,0.5,miss@10
+P11,Human Resources Manager,Operations & HR,CAND-111,5,0.9438,CV-085,0.9562,Operations & HR,True,0.143,hit@10
+P12,Full Stack Developer,Engineering,CAND-112,17,0.9434,CAND-120,0.9646,Data & AI,False,0.0,miss@10
+P13,Partner Marketing Specialist,Marketing,CAND-113,10,0.9364,CV-099,0.9682,Leadership/Other,False,0.5,hit@10
+P14,Sales Manager Thailand,Sales & BD,CAND-114,1,0.9704,CAND-114,0.9704,Sales & BD,True,0.0,hit@10
+P15,Business Analyst,Data & AI,CAND-115,13,0.9331,CV-088,0.9675,Operations & HR,False,0.0,miss@10
+P16,UI/UX Designer,Design & Creative,CAND-116,2,0.9635,CAND-103,0.9641,Marketing,False,0.333,hit@10
+P17,AI FS Engineer (LLM & Optimization Focus),Data & AI,CAND-117,31,0.9254,CAND-105,0.9797,Product,False,0.333,miss@10
+P18,Product Manager,Product,CAND-118,38,0.8834,CAND-124,0.9539,Sales & BD,False,0.0,miss@10
+P19,"Regional Lead, UI/UX",Design & Creative,CAND-119,9,0.9413,CAND-103,0.9745,Marketing,False,0.333,hit@10
+P20,Data Scientist,Data & AI,CAND-120,11,0.9483,CV-044,0.9717,Data & AI,True,0.0,miss@10
+P21,DevOps Engineer,Engineering,CAND-121,5,0.9698,CAND-104,0.9853,Data & AI,False,0.727,hit@10
+P22,Business Development - US & EMEA,Sales & BD,CAND-122,20,0.89,CV-019,0.9463,Engineering,False,0.333,miss@10
+P23,Sr. Video Editor (Traditional & AI tools),Design & Creative,CAND-123,13,0.9121,CV-051,0.9674,Design & Creative,True,0.333,miss@10
+P24,SDR - PH (US Market),Sales & BD,CAND-124,1,0.9586,CAND-124,0.9586,Sales & BD,True,1.0,hit@10
+P25,HR (Part-time),Operations & HR,CAND-125,64,0.8714,CV-088,0.9567,Operations & HR,True,0.0,miss@10
+P26,Data Project Manager,Data & AI,CAND-126,11,0.9381,CAND-115,0.9641,Data & AI,True,0.0,miss@10
+P27,Business Intelligence Analyst (ID),Data & AI,CAND-127,26,0.9339,CAND-115,0.9746,Data & AI,True,0.0,miss@10
+P28,"Staff Engineer (Rust, based in SG)",Engineering,CAND-128,1,0.9638,CAND-128,0.9638,Engineering,True,0.667,hit@10
+P29,Senior Fund Accounting Manager,Finance & Legal,CAND-129,1,0.9741,CAND-129,0.9741,Finance & Legal,True,0.0,hit@10
+P30,Sales Manager HK,Sales & BD,CAND-130,1,0.9435,CAND-130,0.9435,Sales & BD,True,0.111,hit@10

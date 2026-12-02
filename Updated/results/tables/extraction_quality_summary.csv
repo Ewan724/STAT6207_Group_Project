@@ -1,0 +1,7 @@
+group,docs,terms,grounded_rate,json_ok_rate,docs_with_validation_errors
+all,210,6413,0.9449555590207391,1.0,0.0
+gt_cv,30,689,0.9579100145137881,1.0,0.0
+gt_jd,30,966,0.8737060041407867,1.0,0.0
+pool_cv,100,3015,0.975787728026534,1.0,0.0
+unlabelled_jd,50,1743,0.9259896729776248,1.0,0.0
+pool_cv_excel_skill_coverage,100,2087,0.8845232390991854,,

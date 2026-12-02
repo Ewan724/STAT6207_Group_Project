@@ -1,0 +1,11 @@
+model,primary_failure_category,count
+M1_tfidf,E1_must_have_coverage_low,1
+M1_tfidf,E2_no_must_have_signal,1
+M1_tfidf,E4_hard_negative_lookalike,8
+M1_tfidf,E8_label_noise_or_recruiter_context,1
+M1_tfidf,hit,19
+M3_ae32,E1_must_have_coverage_low,5
+M3_ae32,E2_no_must_have_signal,1
+M3_ae32,E4_hard_negative_lookalike,7
+M3_ae32,E8_label_noise_or_recruiter_context,4
+M3_ae32,hit,13

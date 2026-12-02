@@ -1,0 +1,95 @@
+{
+  "checks": [
+    {
+      "check": "gt_pair_count",
+      "passed": true,
+      "detail": "30 labelled pairs vs 30 GT JDs / 30 hired CVs"
+    },
+    {
+      "check": "gt_unique_ids",
+      "passed": true,
+      "detail": "unique jd=True, unique cv=True"
+    },
+    {
+      "check": "gt_all_heldout",
+      "passed": true,
+      "detail": "all GT docs marked heldout"
+    },
+    {
+      "check": "no_gt_in_train",
+      "passed": true,
+      "detail": "0 GT docs in train corpus"
+    },
+    {
+      "check": "idf_train_only_vectorizer",
+      "passed": true,
+      "detail": "train_only_no_gt"
+    },
+    {
+      "check": "idf_train_only_ae",
+      "passed": true,
+      "detail": "train_only_no_gt"
+    },
+    {
+      "check": "tie_break_not_lexicographic",
+      "passed": true,
+      "detail": "md5_hash_of_cv_id"
+    },
+    {
+      "check": "candidate_pool_size",
+      "passed": true,
+      "detail": "130 candidates ranked vs 130 expected"
+    },
+    {
+      "check": "all_models_reported",
+      "passed": true,
+      "detail": "models=['M0_random', 'M1_tfidf', 'M2_svd32', 'M3_ae32', 'M4_ae_meta', 'M5_hybrid', 'M6_role_heuristic']"
+    },
+    {
+      "check": "tie_break_first_member_prefix_informational",
+      "passed": true,
+      "detail": "no tied scores at 6dp for M3"
+    },
+    {
+      "check": "tie_break_counterfactual_informational",
+      "passed": true,
+      "detail": "0/30 M3 JDs would change rank under the old lexicographic tie-break. Actual tie-break is hash (checked above)."
+    },
+    {
+      "check": "heldout_query_coverage_informational",
+      "passed": true,
+      "detail": "29/30 held-out JDs have >=1 mapped cluster; zero: P08"
+    },
+    {
+      "check": "feedback_case_P02",
+      "passed": true,
+      "detail": "AE-32 rank=7, tie_group=1, old_lex_rank=7, delta=0"
+    },
+    {
+      "check": "feedback_case_P07",
+      "passed": true,
+      "detail": "AE-32 rank=44, tie_group=1, old_lex_rank=44, delta=0"
+    },
+    {
+      "check": "feedback_case_P08",
+      "passed": true,
+      "detail": "AE-32 rank=30, tie_group=1, old_lex_rank=30, delta=0"
+    },
+    {
+      "check": "random_baseline_sane",
+      "passed": true,
+      "detail": "empirical=0.033333, expected~0.077"
+    }
+  ],
+  "n_checks": 16,
+  "n_passed": 16,
+  "warnings": [
+    "Held-out query representation: 1 JD(s) (P08) have zero exact keyword-cluster matches after train-only canonicalisation. Their TF-IDF/SVD query vectors are all-zero, so M1/M2 cannot rank them by content and the observed order is the hash tie-break. This is a representation limitation, not model evidence. See results/tables/heldout_query_coverage.csv.",
+    "Old lexicographic tie-break would have reported M1_tfidf Recall@10 = 20/30 instead of the hash-based 19/30. The difference comes from a large all-zero-score tie, so the old rule inflated the headline; the hash rule removes that ID-order artefact.",
+    "Old lexicographic tie-break would have reported M2_svd32 Recall@10 = 21/30 instead of the hash-based 20/30. The difference comes from a large all-zero-score tie, so the old rule inflated the headline; the hash rule removes that ID-order artefact."
+  ],
+  "n_candidates": 130,
+  "n_gt_pairs": 30,
+  "train_docs": 145,
+  "heldout_docs": 65
+}

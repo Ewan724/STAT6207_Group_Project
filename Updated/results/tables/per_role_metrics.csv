@@ -1,0 +1,17 @@
+model,role_family,n,recall_at_10,mrr_at_10
+M1_tfidf,Data & AI,7,0.5714285714285714,0.27976190476190477
+M1_tfidf,Design & Creative,4,1.0,0.43749999999999994
+M1_tfidf,Engineering,5,0.6,0.6
+M1_tfidf,Finance & Legal,2,1.0,0.5833333333333333
+M1_tfidf,Marketing,3,0.3333333333333333,0.16666666666666666
+M1_tfidf,Operations & HR,2,0.0,0.0
+M1_tfidf,Product,2,0.0,0.0
+M1_tfidf,Sales & BD,5,1.0,0.32666666666666666
+M3_ae32,Data & AI,7,0.14285714285714285,0.017857142857142856
+M3_ae32,Design & Creative,4,0.5,0.1527777777777778
+M3_ae32,Engineering,5,0.4,0.24
+M3_ae32,Finance & Legal,2,0.5,0.5
+M3_ae32,Marketing,3,0.6666666666666666,0.19999999999999998
+M3_ae32,Operations & HR,2,0.5,0.1
+M3_ae32,Product,2,0.0,0.0
+M3_ae32,Sales & BD,5,0.8,0.6285714285714286

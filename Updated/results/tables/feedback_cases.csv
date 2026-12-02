@@ -1,0 +1,4 @@
+model,jd_id,hired_cv_id,hash_rank,lexicographic_rank,rank_delta_lex_minus_hash,tie_group_size,hired_cand_id
+M3_ae32,P02,CAND-102,7,7,0,1,True
+M3_ae32,P07,CAND-107,44,44,0,1,True
+M3_ae32,P08,CAND-108,30,30,0,1,True
