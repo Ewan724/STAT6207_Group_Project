@@ -1,0 +1,11 @@
+{
+  "attempted": 210,
+  "success_or_fallback": 210,
+  "failures": 0,
+  "fallback_count": 0,
+  "json_success_rate": 1.0,
+  "mean_elapsed_sec": 11.652542857142858,
+  "model": "qwen3.5:4b",
+  "new_calls": 0,
+  "cache_hits": 210
+}

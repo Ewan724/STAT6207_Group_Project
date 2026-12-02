@@ -1,0 +1,31 @@
+hired_cv_id,jd_id,top1_pool_cv,top1_cosine,top2_pool_cv,top2_cosine,top3_pool_cv,top3_cosine,top1_title,top1_company,title_match,company_match,decision
+CAND-101,P01,CV-075,0.4771,CV-079,0.4523,CV-082,0.3783,Assistant Senior Finance Manager,Linnovate Partners (AFS) Sdn Bhd,False,False,keep_new
+CAND-102,P02,CV-058,0.4842,CV-057,0.3851,CV-064,0.1868,Senior Commercial & Business Development Manager – Food Division,PT Esco Chemicals Mitrautama,False,False,keep_new
+CAND-103,P03,CV-068,0.3466,CV-069,0.3363,CV-065,0.33,Deputy Manager - Marketing,Duroflex Group,False,False,keep_new
+CAND-104,P04,CV-012,0.305,CV-045,0.2989,CV-046,0.2881,Software Engineer,Aytas Tech Solutions Inc.,False,False,keep_new
+CAND-105,P05,CV-097,0.2645,CV-065,0.1837,CV-022,0.182,Founding Head of Indonesia,Korean e-commerce company,False,False,keep_new
+CAND-106,P06,CV-042,0.2186,CV-031,0.2128,CV-045,0.211,Senior Data Scientist,Uber,False,False,keep_new
+CAND-107,P07,CV-068,0.3183,CV-069,0.317,CV-065,0.3022,Deputy Manager - Marketing,Duroflex Group,False,False,keep_new
+CAND-108,P08,CV-002,0.5511,CV-021,0.1466,CV-064,0.1287,Field Service Engineer I,ASM WPE (S) Ltd,False,False,keep_new
+CAND-109,P09,CV-018,0.2808,CV-016,0.2563,CV-029,0.1814,Senior Software Engineer,"Maya Bank, Inc.",False,False,keep_new
+CAND-110,P10,CV-048,0.4376,CV-047,0.3172,CV-054,0.2789,Lead UI/UX Designer,Thumb Technologies,False,False,keep_new
+CAND-111,P11,CV-088,0.5261,CV-089,0.422,CV-086,0.2947,Senior Human Resources Officer,Metaverse Cloud Solution Pte Ltd,False,False,keep_new
+CAND-112,P12,CV-005,0.2968,CV-013,0.2612,CV-008,0.2341,Fullstack Engineer,3Commas,False,False,keep_new
+CAND-113,P13,CV-093,0.2868,CV-068,0.273,CV-065,0.2627,President & Head - Business & Strategy,Marketing agency (India),False,False,keep_new
+CAND-114,P14,CV-016,0.1308,CV-038,0.1264,CV-021,0.1188,Mobile Developer Lead,Niibu Inc.,False,False,keep_new
+CAND-115,P15,CV-039,0.3362,CV-069,0.2595,CV-045,0.2582,Business Data Analyst,RAKBANK,False,False,keep_new
+CAND-116,P16,CV-048,0.5034,CV-054,0.3859,CV-052,0.2408,Lead UI/UX Designer,Thumb Technologies,False,False,keep_new
+CAND-117,P17,CV-040,0.3167,CV-046,0.2653,CV-041,0.244,Applied AI Engineer,Bain & Company,False,False,keep_new
+CAND-118,P18,CV-097,0.1865,CV-069,0.1609,CV-052,0.152,Founding Head of Indonesia,Korean e-commerce company,False,False,keep_new
+CAND-119,P19,CV-048,0.5065,CV-054,0.2866,CV-047,0.2773,Lead UI/UX Designer,Thumb Technologies,False,False,keep_new
+CAND-120,P20,CV-042,0.2018,CV-035,0.1768,CV-041,0.1684,Senior Data Scientist,Uber,False,False,keep_new
+CAND-121,P21,CV-007,0.2225,CV-004,0.2076,CV-003,0.2018,Site Reliability Engineer,Quesscorp Holdings Pte. Ltd.,True,False,keep_new
+CAND-122,P22,CV-064,0.2781,CV-059,0.2305,CV-058,0.2202,Account Development Representative,Survalent Technology,False,False,keep_new
+CAND-123,P23,CV-048,0.3963,CV-052,0.3006,CV-054,0.2604,Lead UI/UX Designer,Thumb Technologies,False,False,keep_new
+CAND-124,P24,CV-064,0.3055,CV-055,0.2812,CV-058,0.2605,Account Development Representative,Survalent Technology,False,False,keep_new
+CAND-125,P25,CV-086,0.3287,CV-088,0.2958,CV-089,0.2623,Human Resources Business Partner | Regional Onshore Lead (Asia),CYAN RENEWABLES (FORMERLY MMA OFFSHORE),False,False,keep_new
+CAND-126,P26,CV-045,0.2709,CV-087,0.2286,CV-039,0.2229,Data Engineer Lead,CBTW,False,False,keep_new
+CAND-127,P27,CV-039,0.2687,CV-045,0.2451,CV-097,0.2378,Business Data Analyst,RAKBANK,False,False,keep_new
+CAND-128,P28,CV-011,0.2193,CV-012,0.1913,CV-006,0.1903,Software Engineer,LayerZero Labs Ltd,False,False,keep_new
+CAND-129,P29,CV-082,0.2994,CV-079,0.2924,CV-076,0.2718,Accountant,TotalEnergies Charging Services Singapore Pte Ltd,False,False,keep_new
+CAND-130,P30,CV-055,0.2853,CV-077,0.2618,CV-080,0.2572,Director of Business (Contract Role),Whale AI,False,False,keep_new

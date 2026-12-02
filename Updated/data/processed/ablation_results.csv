@@ -1,0 +1,8 @@
+model,recall_at_10,hit_at_1,mrr_at_10,notes
+M0_random,0.033333,0.0,0.003704,uniform random
+M1_tfidf,0.633333,0.2,0.333611,TF-IDF cosine (train-only IDF)
+M2_svd32,0.666667,0.066667,0.219418,SVD-32 cosine (train-only IDF)
+M3_ae32,0.433333,0.166667,0.229299,Primary AE-32 cosine (train-only IDF)
+M4_ae_meta,0.866667,0.266667,0.375159,AE + metadata
+M5_hybrid,0.4,0.133333,0.186601,AE + must-have (exploratory)
+M6_role_heuristic,0.966667,0.333333,0.454881,Role-family heuristic

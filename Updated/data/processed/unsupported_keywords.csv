@@ -1,0 +1,562 @@
+doc_id,field,keyword,reason
+CAND-101,domains,Auditing,not_in_source
+CAND-101,soft_skills,Team Leadership,not_in_source
+CAND-101,soft_skills,Process Optimization,not_in_source
+CAND-101,soft_skills,Stakeholder Management,not_in_source
+CAND-103,soft_skills,Strategic Planning,not_in_source
+CAND-103,soft_skills,Team Management,not_in_source
+CAND-103,soft_skills,Campaign Optimization,not_in_source
+CAND-104,domains,machine learning,not_in_source
+CAND-104,domains,cloud computing,not_in_source
+CAND-104,domains,software development,not_in_source
+CAND-104,soft_skills,cost optimization,not_in_source
+CAND-104,soft_skills,workflow automation,not_in_source
+CAND-104,soft_skills,legacy refactoring,not_in_source
+CAND-104,soft_skills,performance tuning,not_in_source
+CAND-104,soft_skills,team leadership,not_in_source
+CAND-105,soft_skills,Strategic Planning,not_in_source
+CAND-105,soft_skills,Risk Identification,not_in_source
+CAND-105,soft_skills,Team Alignment,not_in_source
+CAND-105,soft_skills,Stakeholder Management,not_in_source
+CAND-106,soft_skills,Leadership,not_in_source
+CAND-106,soft_skills,Strategic Planning,not_in_source
+CAND-106,soft_skills,Cross-functional Collaboration,not_in_source
+CAND-106,soft_skills,Stakeholder Management,not_in_source
+CAND-107,domains,Financial Services,not_in_source
+CAND-107,soft_skills,Strategic Planning,not_in_source
+CAND-107,soft_skills,Client Relations,not_in_source
+CAND-107,soft_skills,Cross-functional Collaboration,not_in_source
+CAND-108,soft_skills,Mentoring,not_in_source
+CAND-109,skills,Project Delivery,not_in_source
+CAND-109,skills,Cloud Computing,not_in_source
+CAND-109,skills,Database Management,not_in_source
+CAND-109,domains,Cloud Computing,not_in_source
+CAND-109,soft_skills,Project Delivery,not_in_source
+CAND-109,soft_skills,Execution Management,not_in_source
+CAND-110,skills,Wireframing,not_in_source
+CAND-110,skills,Storyboarding,not_in_source
+CAND-110,soft_skills,Cross-functional Collaboration,not_in_source
+CAND-110,soft_skills,Strategic Planning,not_in_source
+CAND-110,soft_skills,Project Delivery,not_in_source
+CAND-110,soft_skills,Team Coordination,not_in_source
+CAND-111,skills,Employee Relations,not_in_source
+CAND-111,domains,International Operations,not_in_source
+CAND-111,soft_skills,Team Leadership,not_in_source
+CAND-111,soft_skills,Dispute Resolution,not_in_source
+CAND-111,soft_skills,Stakeholder Management,not_in_source
+CAND-112,skills,Weighted Price Computation,not_in_source
+CAND-112,skills,Mentorship,not_in_source
+CAND-112,skills,CI Pipeline Optimization,not_in_source
+CAND-112,skills,UI Component Development,not_in_source
+CAND-112,domains,Disaster Alert System,not_in_source
+CAND-112,soft_skills,Mentorship,not_in_source
+CAND-112,soft_skills,Collaboration,not_in_source
+CAND-112,soft_skills,Cross-Functional Teamwork,not_in_source
+CAND-114,domains,Manufacturing,not_in_source
+CAND-115,domains,Business Intelligence,not_in_source
+CAND-115,soft_skills,Collaboration,not_in_source
+CAND-115,soft_skills,Strategic Thinking,not_in_source
+CAND-115,soft_skills,Project Leadership,not_in_source
+CAND-115,soft_skills,Process Optimization,not_in_source
+CAND-115,soft_skills,Stakeholder Management,not_in_source
+CAND-117,skills,Deep Learning,not_in_source
+CAND-117,skills,Model Deployment,not_in_source
+CAND-117,skills,Data Engineering,not_in_source
+CAND-117,skills,System Design,not_in_source
+CAND-117,domains,Robotics Process Automation,not_in_source
+CAND-117,soft_skills,Co-development,not_in_source
+CAND-117,soft_skills,Mentoring,not_in_source
+CAND-117,soft_skills,Cross-timezone collaboration,not_in_source
+CAND-117,soft_skills,Project coordination,not_in_source
+CAND-117,soft_skills,Testing coordination,not_in_source
+CAND-118,domains,E-commerce,not_in_source
+CAND-118,soft_skills,Mentoring,not_in_source
+CAND-119,soft_skills,Mentoring,not_in_source
+CAND-120,skills,Statistical Modeling,not_in_source
+CAND-120,domains,Robotics,not_in_source
+CAND-120,domains,Manufacturing,not_in_source
+CAND-120,domains,Energy Sector,not_in_source
+CAND-120,domains,Product Development,not_in_source
+CAND-120,soft_skills,Team Collaboration,not_in_source
+CAND-120,soft_skills,Problem Solving,not_in_source
+CAND-120,soft_skills,Project Management,not_in_source
+CAND-121,skills,automation,not_in_source
+CAND-122,soft_skills,implementation ownership,not_in_source
+CAND-122,soft_skills,performance optimization,not_in_source
+CAND-122,soft_skills,pilot project leadership,not_in_source
+CAND-123,domains,Flavors & Fragrances,not_in_source
+CAND-123,soft_skills,Team Mentoring,not_in_source
+CAND-123,soft_skills,Cross-Functional Collaboration,not_in_source
+CAND-123,soft_skills,Strategic Planning,not_in_source
+CAND-124,soft_skills,Strategic Planning,not_in_source
+CAND-124,soft_skills,Team Collaboration,not_in_source
+CAND-124,soft_skills,Client Engagement,not_in_source
+CAND-124,soft_skills,Data Analysis,not_in_source
+CAND-124,soft_skills,Problem Solving,not_in_source
+CAND-125,domains,Human Resources,not_in_source
+CAND-125,domains,Sports Broadcasting,not_in_source
+CAND-125,domains,Corporate Communications,not_in_source
+CAND-125,soft_skills,Strategic Partnership,not_in_source
+CAND-125,soft_skills,Analysis,not_in_source
+CAND-125,soft_skills,Mentoring,not_in_source
+CAND-126,domains,Airline Industry,not_in_source
+CAND-127,domains,software engineering,not_in_source
+CAND-127,soft_skills,collaboration,not_in_source
+CAND-127,soft_skills,problem solving,not_in_source
+CAND-128,domains,Protocol Engineering,not_in_source
+CAND-129,domains,Investment Management,not_in_source
+CAND-129,soft_skills,Team Supervision,not_in_source
+CAND-129,soft_skills,Client Management,not_in_source
+CAND-129,soft_skills,Mentorship,not_in_source
+CAND-130,domains,Vitreo-Retinal Surgery,not_in_source
+CAND-130,soft_skills,Team Leadership,not_in_source
+P01,key_responsibilities,Compliance Assurance,not_in_source
+P02,must_have_keywords,English language,not_in_source
+P02,must_have_keywords,distributor management,not_in_source
+P02,must_have_keywords,regulatory compliance,not_in_source
+P02,nice_to_have_keywords,sales forecasting,not_in_source
+P02,nice_to_have_keywords,project management,not_in_source
+P02,key_responsibilities,coordinating orders and deliveries,not_in_source
+P03,nice_to_have_keywords,AI tools proficiency,not_in_source
+P04,soft_skills,collaboration,not_in_source
+P05,nice_to_have_keywords,AI tools usage,not_in_source
+P05,nice_to_have_keywords,Chinese language,not_in_source
+P05,domain_knowledge,shipping processes,not_in_source
+P05,soft_skills,decision recording,not_in_source
+P05,soft_skills,technical communication,not_in_source
+P05,soft_skills,stakeholder alignment,not_in_source
+P05,key_responsibilities,PRD creation,not_in_source
+P05,key_responsibilities,QA execution,not_in_source
+P05,key_responsibilities,integration specification,not_in_source
+P05,key_responsibilities,issue reproduction,not_in_source
+P05,key_responsibilities,stakeholder alignment,not_in_source
+P08,tools_technologies,12 inch wafer fabs,not_in_source
+P08,languages,English,not_in_source
+P08,soft_skills,work independently team collaboration,not_in_source
+P10,must_have_keywords,HTML/CSS,not_in_source
+P10,soft_skills,creativity,not_in_source
+P10,soft_skills,empathy,not_in_source
+P10,key_responsibilities,collaborate with product managers,not_in_source
+P11,soft_skills,confidentiality,not_in_source
+P12,nice_to_have_keywords,AI fluency,not_in_source
+P12,nice_to_have_keywords,mobile app shipping,not_in_source
+P12,nice_to_have_keywords,Mac ownership,not_in_source
+P12,domain_knowledge,query optimization,not_in_source
+P12,domain_knowledge,memory management,not_in_source
+P12,key_responsibilities,manage Intercom support system,not_in_source
+P13,nice_to_have_keywords,commercial negotiation,not_in_source
+P13,nice_to_have_keywords,technical features translation,not_in_source
+P14,soft_skills,strategic development,not_in_source
+P14,soft_skills,customer management,not_in_source
+P14,soft_skills,stakeholder engagement,not_in_source
+P14,soft_skills,win strategy,not_in_source
+P17,soft_skills,teamwork,not_in_source
+P19,soft_skills,mentoring,not_in_source
+P19,soft_skills,strategic thinking,not_in_source
+P19,key_responsibilities,create interfaces,not_in_source
+P19,key_responsibilities,liaise stakeholders,not_in_source
+P20,must_have_keywords,python programming,not_in_source
+P20,must_have_keywords,scikit-learn library,not_in_source
+P20,must_have_keywords,aws cloud services,not_in_source
+P20,must_have_keywords,azure cloud services,not_in_source
+P20,must_have_keywords,gcp cloud services,not_in_source
+P20,must_have_keywords,agile methodology,not_in_source
+P20,education_requirements,masters degree,not_in_source
+P20,education_requirements,phd in computer science,not_in_source
+P20,education_requirements,phd in ai,not_in_source
+P20,education_requirements,phd in machine learning,not_in_source
+P20,education_requirements,phd in data science,not_in_source
+P20,soft_skills,mentoring,not_in_source
+P21,domain_knowledge,performance optimization,not_in_source
+P21,soft_skills,troubleshooting,not_in_source
+P21,soft_skills,problem-solving,not_in_source
+P23,soft_skills,story-driven content creation,not_in_source
+P23,soft_skills,collaboration,not_in_source
+P23,soft_skills,testing,not_in_source
+P23,soft_skills,innovation,not_in_source
+P23,soft_skills,efficiency,not_in_source
+P23,soft_skills,trend awareness,not_in_source
+P23,key_responsibilities,Develop marketing campaigns,not_in_source
+P23,key_responsibilities,Maintain narrative excellence,not_in_source
+P24,must_have_keywords,lead qualification,not_in_source
+P24,must_have_keywords,meeting booking,not_in_source
+P24,must_have_keywords,crm management,not_in_source
+P24,soft_skills,reliability,not_in_source
+P24,key_responsibilities,lead qualification,not_in_source
+P24,key_responsibilities,meeting booking,not_in_source
+P24,key_responsibilities,crm management,not_in_source
+P25,must_have_keywords,organizational skills,not_in_source
+P27,nice_to_have_keywords,CI/CD,not_in_source
+P27,soft_skills,presentation,not_in_source
+P27,key_responsibilities,host training sessions,not_in_source
+P29,soft_skills,multi-tasking,not_in_source
+P30,must_have_keywords,lead generation,not_in_source
+P30,must_have_keywords,confidentiality,not_in_source
+P30,nice_to_have_keywords,Cantonese fluency,not_in_source
+P30,nice_to_have_keywords,English fluency,not_in_source
+P30,nice_to_have_keywords,Chinese fluency,not_in_source
+P30,soft_skills,discretion,not_in_source
+P30,soft_skills,detail orientation,not_in_source
+CV-001,skills,Apache Kafka,not_in_source
+CV-001,domains,Backend Development,not_in_source
+CV-001,domains,Cloud Infrastructure,not_in_source
+CV-001,domains,System Design,not_in_source
+CV-001,soft_skills,Team Management,not_in_source
+CV-001,soft_skills,Agile Leadership,not_in_source
+CV-002,domains,Process Control,not_in_source
+CV-002,soft_skills,Team Leadership,not_in_source
+CV-002,soft_skills,Safety Compliance,not_in_source
+CV-003,skills,end-to-end development,not_in_source
+CV-003,skills,microservices architecture,not_in_source
+CV-003,skills,payment gateway integration,not_in_source
+CV-003,skills,API security hardening,not_in_source
+CV-003,skills,database query optimization,not_in_source
+CV-003,skills,injection attack prevention,not_in_source
+CV-003,skills,CSRF protection,not_in_source
+CV-003,skills,audit logging implementation,not_in_source
+CV-003,skills,logic refactoring,not_in_source
+CV-003,skills,defect rate reduction,not_in_source
+CV-003,skills,administrative dashboard rebuilding,not_in_source
+CV-003,skills,batch action development,not_in_source
+CV-003,skills,export tooling creation,not_in_source
+CV-003,skills,user management systems,not_in_source
+CV-003,domains,Sales Platform Development,not_in_source
+CV-003,domains,Payment Gateway Integration,not_in_source
+CV-003,soft_skills,end-to-end architecture,not_in_source
+CV-003,soft_skills,security remediation,not_in_source
+CV-003,soft_skills,defect rate reduction,not_in_source
+CV-003,soft_skills,process automation,not_in_source
+CV-004,domains,Full-Stack Development,not_in_source
+CV-004,domains,Infrastructure Management,not_in_source
+CV-004,soft_skills,Open-sourcing,not_in_source
+CV-005,domains,Frontend Development,not_in_source
+CV-005,domains,Backend Development,not_in_source
+CV-005,domains,Event-driven Architecture,not_in_source
+CV-006,domains,Cloud Computing,not_in_source
+CV-006,soft_skills,Performance optimization,not_in_source
+CV-006,soft_skills,Team collaboration,not_in_source
+CV-007,domains,Containerized Data Platforms,not_in_source
+CV-008,skills,API Development,not_in_source
+CV-008,domains,Full Stack Development,not_in_source
+CV-008,soft_skills,Leadership,not_in_source
+CV-008,soft_skills,Coordination,not_in_source
+CV-008,soft_skills,Problem Solving,not_in_source
+CV-010,skills,Team Leadership,not_in_source
+CV-010,tools_technologies,PostgreSQL,not_in_source
+CV-011,skills,structured reporting,not_in_source
+CV-011,domains,fintech,not_in_source
+CV-011,domains,cryptocurrency,not_in_source
+CV-011,soft_skills,technical leadership,not_in_source
+CV-011,soft_skills,root cause analysis,not_in_source
+CV-011,soft_skills,end-to-end delivery,not_in_source
+CV-012,domains,Payment Processing,not_in_source
+CV-012,soft_skills,Cross-functional Collaboration,not_in_source
+CV-012,soft_skills,Requirements Analysis,not_in_source
+CV-012,soft_skills,Quality Assurance,not_in_source
+CV-012,soft_skills,Team Leadership,not_in_source
+CV-013,skills,Architecture Ownership,not_in_source
+CV-013,skills,Deployment Management,not_in_source
+CV-013,domains,Architecture Ownership,not_in_source
+CV-013,domains,Deployment Management,not_in_source
+CV-013,soft_skills,Architecture Ownership,not_in_source
+CV-013,soft_skills,Deployment Management,not_in_source
+CV-014,domains,Embedded Systems,not_in_source
+CV-014,domains,Firmware Development,not_in_source
+CV-014,domains,Automotive Electronics,not_in_source
+CV-014,soft_skills,Problem Solving,not_in_source
+CV-014,soft_skills,System Validation,not_in_source
+CV-014,soft_skills,Technical Leadership,not_in_source
+CV-015,soft_skills,Architectural Ownership,not_in_source
+CV-016,soft_skills,Mentoring,not_in_source
+CV-017,soft_skills,Defect Documentation,not_in_source
+CV-017,soft_skills,Team Collaboration,not_in_source
+CV-018,domains,API Integration,not_in_source
+CV-018,domains,Freelance Consulting,not_in_source
+CV-018,soft_skills,Architecture Design,not_in_source
+CV-021,domains,API Development,not_in_source
+CV-023,skills,API Testing,not_in_source
+CV-023,skills,Automation Framework,not_in_source
+CV-023,skills,Test Strategy Planning,not_in_source
+CV-023,skills,Architecture Decision,not_in_source
+CV-023,skills,Team Norms Definition,not_in_source
+CV-023,skills,Security Vulnerability Discovery,not_in_source
+CV-023,skills,Concurrency Issue Detection,not_in_source
+CV-023,skills,Data Persistence Failure Analysis,not_in_source
+CV-023,skills,Timestamp Inconsistency Detection,not_in_source
+CV-023,skills,Input Boundary Violation Analysis,not_in_source
+CV-023,domains,Web Testing,not_in_source
+CV-023,domains,Mobile Testing,not_in_source
+CV-023,domains,API Testing,not_in_source
+CV-023,domains,SaaS Platform Testing,not_in_source
+CV-023,domains,Game Development Testing,not_in_source
+CV-023,domains,Security Testing,not_in_source
+CV-023,domains,End-to-End Testing,not_in_source
+CV-023,soft_skills,Framework Design,not_in_source
+CV-023,soft_skills,Implementation Experience,not_in_source
+CV-023,soft_skills,Test Case Planning,not_in_source
+CV-023,soft_skills,Architecture Decision,not_in_source
+CV-023,soft_skills,Team Norms Definition,not_in_source
+CV-023,soft_skills,Security Vulnerability Discovery,not_in_source
+CV-023,soft_skills,Concurrency Issue Detection,not_in_source
+CV-023,soft_skills,Data Persistence Failure Analysis,not_in_source
+CV-023,soft_skills,Timestamp Inconsistency Detection,not_in_source
+CV-023,soft_skills,Input Boundary Violation Analysis,not_in_source
+CV-024,soft_skills,teamwork,not_in_source
+CV-024,soft_skills,collaboration,not_in_source
+CV-026,skills,cross-functional collaboration,not_in_source
+CV-026,domains,cloud infrastructure,not_in_source
+CV-026,soft_skills,collaboration,not_in_source
+CV-027,domains,Full Stack Development,not_in_source
+CV-027,soft_skills,Multi-tasking,not_in_source
+CV-027,soft_skills,Stress Management,not_in_source
+CV-027,soft_skills,Collaboration,not_in_source
+CV-028,domains,Inventory Management,not_in_source
+CV-028,soft_skills,Optimized,not_in_source
+CV-030,domains,Event Processing,not_in_source
+CV-030,soft_skills,Team Leadership,not_in_source
+CV-030,soft_skills,Mentorship,not_in_source
+CV-030,soft_skills,Product Delivery,not_in_source
+CV-030,soft_skills,Critical Product Delivery,not_in_source
+CV-031,domains,manufacturing,not_in_source
+CV-031,soft_skills,automated testing,not_in_source
+CV-032,soft_skills,team leadership,not_in_source
+CV-035,skills,Machine Learning,not_in_source
+CV-035,soft_skills,Database design,not_in_source
+CV-035,soft_skills,Architecture arrangement,not_in_source
+CV-036,domains,data engineering,not_in_source
+CV-036,domains,database development,not_in_source
+CV-037,soft_skills,stakeholder-partnering,not_in_source
+CV-039,tools_technologies,PostgreSQL,not_in_source
+CV-039,domains,Business Intelligence,not_in_source
+CV-039,domains,Financial Services,not_in_source
+CV-040,soft_skills,Partnership,not_in_source
+CV-042,domains,Demand Forecasting,not_in_source
+CV-042,domains,Recommender Systems,not_in_source
+CV-042,domains,Inventory Management,not_in_source
+CV-042,soft_skills,Solution Verification,not_in_source
+CV-042,soft_skills,Numerical Stability Detection,not_in_source
+CV-042,soft_skills,Golden Set Curation,not_in_source
+CV-042,soft_skills,Scoring Calibration,not_in_source
+CV-042,soft_skills,Model Variant Selection,not_in_source
+CV-044,domains,Natural-Language Processing,not_in_source
+CV-044,soft_skills,Design Thinking,not_in_source
+CV-044,soft_skills,Cross-Team Leadership,not_in_source
+CV-045,domains,data engineering,not_in_source
+CV-045,soft_skills,technical leadership,not_in_source
+CV-046,soft_skills,collaboration,not_in_source
+CV-046,soft_skills,problem solving,not_in_source
+CV-048,soft_skills,Collaboration,not_in_source
+CV-050,domains,Sports broadcasting,not_in_source
+CV-050,soft_skills,Team leadership,not_in_source
+CV-050,soft_skills,Content development,not_in_source
+CV-050,soft_skills,Cross-department collaboration,not_in_source
+CV-051,soft_skills,collaboration,not_in_source
+CV-051,soft_skills,storyboarding,not_in_source
+CV-051,soft_skills,project coordination,not_in_source
+CV-052,skills,Hardware Software Integration,not_in_source
+CV-052,skills,Community Management,not_in_source
+CV-052,domains,Overseas Social Media,not_in_source
+CV-052,soft_skills,Project Leadership,not_in_source
+CV-052,soft_skills,Venture Incubation,not_in_source
+CV-052,soft_skills,Market Expansion,not_in_source
+CV-053,domains,Agriculture,not_in_source
+CV-054,soft_skills,Content Coordination,not_in_source
+CV-057,domains,Quality Control,not_in_source
+CV-057,soft_skills,Team Training,not_in_source
+CV-059,domains,Account Management,not_in_source
+CV-060,domains,Food & Beverage,not_in_source
+CV-060,soft_skills,Team Mentoring,not_in_source
+CV-060,soft_skills,Performance Improvement,not_in_source
+CV-061,soft_skills,Financial oversight,not_in_source
+CV-061,soft_skills,Stability assurance,not_in_source
+CV-061,soft_skills,Performance monitoring,not_in_source
+CV-061,soft_skills,Methodology design,not_in_source
+CV-061,soft_skills,Process improvement,not_in_source
+CV-061,soft_skills,Efficiency enhancement,not_in_source
+CV-061,soft_skills,Cycle time reduction,not_in_source
+CV-062,skills,Store Layout Planning,not_in_source
+CV-062,soft_skills,Strategic Planning,not_in_source
+CV-063,domains,Engineering,not_in_source
+CV-064,skills,Lead Generation,not_in_source
+CV-064,domains,Telecommunications,not_in_source
+CV-064,soft_skills,Mentoring,not_in_source
+CV-064,soft_skills,Strategic Planning,not_in_source
+CV-064,soft_skills,Performance Analysis,not_in_source
+CV-067,soft_skills,Leadership,not_in_source
+CV-067,soft_skills,Strategic Planning,not_in_source
+CV-067,soft_skills,Process Optimization,not_in_source
+CV-067,soft_skills,Data Analysis,not_in_source
+CV-067,soft_skills,Client Acquisition,not_in_source
+CV-070,domains,Content Creation,not_in_source
+CV-070,domains,Video Production,not_in_source
+CV-070,soft_skills,Creative Direction,not_in_source
+CV-070,soft_skills,Content Strategy,not_in_source
+CV-070,soft_skills,Project Management,not_in_source
+CV-070,soft_skills,Trend Analysis,not_in_source
+CV-072,soft_skills,Event Coordination,not_in_source
+CV-073,soft_skills,Strategic Planning,not_in_source
+CV-073,soft_skills,Team Coordination,not_in_source
+CV-074,domains,Social Media Advertising,not_in_source
+CV-074,domains,Web Development,not_in_source
+CV-074,domains,Data Analysis,not_in_source
+CV-074,soft_skills,Cross-functional collaboration,not_in_source
+CV-074,soft_skills,Strategic alignment,not_in_source
+CV-074,soft_skills,Performance optimization,not_in_source
+CV-076,soft_skills,Data-driven Decision Making,not_in_source
+CV-076,soft_skills,Cross-functional Collaboration,not_in_source
+CV-077,tools_technologies,Google Sheets,not_in_source
+CV-078,domains,taxation,not_in_source
+CV-078,soft_skills,coordination,not_in_source
+CV-078,soft_skills,forecasting,not_in_source
+CV-082,soft_skills,Team Leadership,not_in_source
+CV-082,soft_skills,Financial Analysis,not_in_source
+CV-082,soft_skills,Audit Liaison,not_in_source
+CV-084,skills,Lead generation,not_in_source
+CV-084,soft_skills,Problem solving,not_in_source
+CV-084,soft_skills,Data analysis,not_in_source
+CV-086,domains,Asia Pacific,not_in_source
+CV-087,domains,hospitality,not_in_source
+CV-088,domains,Compliance,not_in_source
+CV-088,soft_skills,Problem Solving,not_in_source
+CV-088,soft_skills,Strategic Planning,not_in_source
+CV-088,soft_skills,Team Leadership,not_in_source
+CV-088,soft_skills,Project Management,not_in_source
+CV-088,soft_skills,Analytical Thinking,not_in_source
+CV-088,soft_skills,Adaptability,not_in_source
+CV-088,soft_skills,Cross-functional Collaboration,not_in_source
+CV-089,domains,Human Resources,not_in_source
+CV-089,domains,Corporate Communications,not_in_source
+CV-090,tools_technologies,CRM systems,not_in_source
+CV-091,domains,Human Resources,not_in_source
+CV-093,soft_skills,Strategic Planning,not_in_source
+CV-093,soft_skills,Campaign Execution,not_in_source
+CV-094,domains,facility management,not_in_source
+CV-094,soft_skills,system integration,not_in_source
+CV-094,soft_skills,strategic planning,not_in_source
+CV-095,skills,race condition prevention,not_in_source
+CV-095,tools_technologies,Sails.js,not_in_source
+CV-095,soft_skills,strategic improvement,not_in_source
+CV-096,domains,ticketing systems,not_in_source
+CV-096,soft_skills,technical strategy,not_in_source
+CV-096,soft_skills,process optimization,not_in_source
+CV-098,soft_skills,Problem Resolution,not_in_source
+CV-098,soft_skills,Multi-tasking,not_in_source
+CV-098,soft_skills,Process Improvement,not_in_source
+CV-099,domains,Telecommunications,not_in_source
+CV-099,soft_skills,Process Optimization,not_in_source
+CV-099,soft_skills,Stakeholder Engagement,not_in_source
+JD-001,soft_skills,collaboration,not_in_source
+JD-003,nice_to_have_keywords,CI/CD,not_in_source
+JD-003,soft_skills,presentation,not_in_source
+JD-005,must_have_keywords,Python programming,not_in_source
+JD-005,nice_to_have_keywords,R programming,not_in_source
+JD-005,education_requirements,Master's degree,not_in_source
+JD-005,soft_skills,mentoring,not_in_source
+JD-008,soft_skills,adaptability,not_in_source
+JD-008,soft_skills,deadline adherence,not_in_source
+JD-009,nice_to_have_keywords,storyboarding,not_in_source
+JD-009,tools_technologies,Post-Production,not_in_source
+JD-009,soft_skills,strategic thinking,not_in_source
+JD-009,soft_skills,presentation skills,not_in_source
+JD-009,key_responsibilities,ensure visual consistency,not_in_source
+JD-009,key_responsibilities,produce marketing assets,not_in_source
+JD-010,soft_skills,user data analysis,not_in_source
+JD-010,soft_skills,iteration capability,not_in_source
+JD-012,soft_skills,detail orientation,not_in_source
+JD-014,soft_skills,troubleshooting,not_in_source
+JD-014,soft_skills,problem solving,not_in_source
+JD-015,languages,English,not_in_source
+JD-015,soft_skills,collaboration,not_in_source
+JD-017,nice_to_have_keywords,Independent Operation,not_in_source
+JD-017,nice_to_have_keywords,Team Collaboration,not_in_source
+JD-017,soft_skills,Independent Operation,not_in_source
+JD-017,soft_skills,Team Collaboration,not_in_source
+JD-017,key_responsibilities,Network Infrastructure Setup,not_in_source
+JD-017,key_responsibilities,Firewall Configuration,not_in_source
+JD-019,tools_technologies,Cisco IOS,not_in_source
+JD-019,domain_knowledge,packet analysis,not_in_source
+JD-019,key_responsibilities,vendor coordination,not_in_source
+JD-019,key_responsibilities,documentation creation,not_in_source
+JD-019,key_responsibilities,Change Control participation,not_in_source
+JD-020,soft_skills,collaboration,not_in_source
+JD-021,nice_to_have_keywords,Mandarin language,not_in_source
+JD-021,key_responsibilities,documentation maintenance,not_in_source
+JD-021,key_responsibilities,QC process improvement,not_in_source
+JD-021,key_responsibilities,embedded software development,not_in_source
+JD-022,must_have_keywords,English communication,not_in_source
+JD-022,domain_knowledge,cloud architecture,not_in_source
+JD-022,soft_skills,architecting,not_in_source
+JD-022,soft_skills,collaboration,not_in_source
+JD-022,soft_skills,planning,not_in_source
+JD-022,soft_skills,communication,not_in_source
+JD-022,soft_skills,code quality,not_in_source
+JD-022,key_responsibilities,Integrate with gRPC,not_in_source
+JD-023,soft_skills,mentoring,not_in_source
+JD-026,domain_knowledge,compliance frameworks,not_in_source
+JD-028,nice_to_have_keywords,PostgreSQL database,not_in_source
+JD-028,key_responsibilities,risk identification,not_in_source
+JD-028,key_responsibilities,resource planning,not_in_source
+JD-028,key_responsibilities,execution monitoring,not_in_source
+JD-029,nice_to_have_keywords,Top Management collaboration,not_in_source
+JD-029,nice_to_have_keywords,policy making guidance,not_in_source
+JD-029,nice_to_have_keywords,efficiency identification,not_in_source
+JD-029,nice_to_have_keywords,asset safeguarding,not_in_source
+JD-029,key_responsibilities,review and analyze numbers,not_in_source
+JD-029,key_responsibilities,prepare tax duties,not_in_source
+JD-029,key_responsibilities,ensure compliance requirements,not_in_source
+JD-031,key_responsibilities,Use external agency tools,not_in_source
+JD-032,soft_skills,communication,not_in_source
+JD-032,soft_skills,hands-on coding,not_in_source
+JD-032,soft_skills,ambiguity tolerance,not_in_source
+JD-032,key_responsibilities,build high-performing teams,not_in_source
+JD-032,key_responsibilities,ensure devops robustness,not_in_source
+JD-034,key_responsibilities,Trend analysis,not_in_source
+JD-035,key_responsibilities,optimize marketing strategies,not_in_source
+JD-036,nice_to_have_keywords,compliance,not_in_source
+JD-036,soft_skills,compliance,not_in_source
+JD-036,key_responsibilities,Integrate AI systems,not_in_source
+JD-039,key_responsibilities,compliance oversight,not_in_source
+JD-039,key_responsibilities,budget planning,not_in_source
+JD-039,key_responsibilities,stakeholder liaison,not_in_source
+JD-040,must_have_keywords,KPI monitoring,not_in_source
+JD-040,nice_to_have_keywords,Shopify expertise,not_in_source
+JD-040,key_responsibilities,Execute daily orders,not_in_source
+JD-041,must_have_keywords,interview coordination,not_in_source
+JD-041,must_have_keywords,hiring needs forecasting,not_in_source
+JD-041,nice_to_have_keywords,self-starter mindset,not_in_source
+JD-041,key_responsibilities,shape employer brand,not_in_source
+JD-042,must_have_keywords,prioritize,not_in_source
+JD-042,tools_technologies,Microsoft Word,not_in_source
+JD-042,tools_technologies,Microsoft Excel,not_in_source
+JD-042,domain_knowledge,intranet site management,not_in_source
+JD-042,key_responsibilities,overseeing booking process,not_in_source
+JD-042,key_responsibilities,maintaining travel intranet site,not_in_source
+JD-043,domain_knowledge,IT systems integration,not_in_source
+JD-043,key_responsibilities,negotiate deals,not_in_source
+JD-044,nice_to_have_keywords,financial statements analysis,not_in_source
+JD-045,must_have_keywords,pressure performance,not_in_source
+JD-045,domain_knowledge,revenue forecasting,not_in_source
+JD-045,soft_skills,relationship building,not_in_source
+JD-045,soft_skills,problem resolution,not_in_source
+JD-045,key_responsibilities,sales forecast maintenance,not_in_source
+JD-046,must_have_keywords,team building,not_in_source
+JD-047,must_have_keywords,technical team cooperation,not_in_source
+JD-047,must_have_keywords,distributors coordination,not_in_source
+JD-047,key_responsibilities,Identify customer demand and benefits,not_in_source
+JD-047,key_responsibilities,Provide services with regular reports,not_in_source
+JD-048,key_responsibilities,sales targets achievement,not_in_source
+JD-048,key_responsibilities,bidding process participation,not_in_source
+JD-048,key_responsibilities,qualification document preparation,not_in_source
+JD-048,key_responsibilities,design proposal coordination,not_in_source
+JD-048,key_responsibilities,post-sales issue resolution,not_in_source
+JD-048,key_responsibilities,complaint handling,not_in_source
+JD-048,key_responsibilities,cross-departmental resource coordination,not_in_source
+JD-049,must_have_keywords,English language,not_in_source
+JD-049,soft_skills,multi-priority management,not_in_source
+JD-049,key_responsibilities,supporting forecasts,not_in_source
+JD-049,key_responsibilities,monitoring competitors,not_in_source
+JD-049,key_responsibilities,participating in conferences,not_in_source
+JD-049,key_responsibilities,conducting presentations,not_in_source
+JD-049,key_responsibilities,maintaining records,not_in_source
+JD-049,key_responsibilities,collaborating with stakeholders,not_in_source
+JD-050,soft_skills,target achievement,not_in_source

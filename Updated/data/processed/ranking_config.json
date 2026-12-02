@@ -1,0 +1,6 @@
+{
+  "idf_fit": "train_only_no_gt",
+  "tie_break": "md5_hash_of_cv_id",
+  "n_candidates": 130,
+  "n_jds": 30
+}

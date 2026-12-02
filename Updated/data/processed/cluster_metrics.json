@@ -1,0 +1,10 @@
+{
+  "cluster_count": 309,
+  "singleton_rate": 0.20711974110032363,
+  "silhouette": 0.3778091319729498,
+  "mean_coherence": 0.7693527508090615,
+  "merge_accuracy_sampled": null,
+  "distance_threshold": 0.5,
+  "unique_train_keywords": 3123,
+  "embedding_method": "char_tfidf_svd"
+}
